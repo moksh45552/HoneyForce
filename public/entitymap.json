@@ -1,0 +1,37 @@
+{
+  "website": {
+    "name": "Honey Force Independent Product Guide",
+    "url": "https://honeyforce.onrender.com/"
+  },
+  "publisher": {
+    "name": "Honey Force Independent Product Guide",
+    "role": "independent affiliate publisher"
+  },
+  "product": {
+    "name": "Honey Force",
+    "category": "men’s wellness dietary supplement",
+    "format": "liquid dropper bottles (shown in supplied product imagery)",
+    "verifiedIngredients": false,
+    "manufacturer": "not verified"
+  },
+  "urls": {
+    "home": "https://honeyforce.onrender.com/",
+    "about-honey-force": "https://honeyforce.onrender.com/about-honey-force/",
+    "ingredients": "https://honeyforce.onrender.com/ingredients/",
+    "benefits": "https://honeyforce.onrender.com/benefits/",
+    "how-it-works": "https://honeyforce.onrender.com/how-it-works/",
+    "how-to-use": "https://honeyforce.onrender.com/how-to-use/",
+    "pricing": "https://honeyforce.onrender.com/pricing/",
+    "reviews": "https://honeyforce.onrender.com/reviews/",
+    "side-effects": "https://honeyforce.onrender.com/side-effects/",
+    "faq": "https://honeyforce.onrender.com/faq/",
+    "shipping-returns": "https://honeyforce.onrender.com/shipping-returns/",
+    "about-us": "https://honeyforce.onrender.com/about-us/",
+    "contact": "https://honeyforce.onrender.com/contact/",
+    "privacy-policy": "https://honeyforce.onrender.com/privacy-policy/",
+    "terms-and-conditions": "https://honeyforce.onrender.com/terms-and-conditions/",
+    "disclaimer": "https://honeyforce.onrender.com/disclaimer/",
+    "affiliate-disclosure": "https://honeyforce.onrender.com/affiliate-disclosure/",
+    "sitemap": "https://honeyforce.onrender.com/sitemap/"
+  }
+}

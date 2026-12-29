@@ -1,0 +1,9 @@
+{
+  "name": "Honey Force Independent Product Guide",
+  "short_name": "Honey Force",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#004f8c",
+  "icons": []
+}

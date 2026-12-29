@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: honeyforce
+    runtime: static
+    buildCommand: echo "Publishing prebuilt static files"
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
